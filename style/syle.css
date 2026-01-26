@@ -27,3 +27,20 @@ background: red;
 color: white;
 
 }
+.pushOne{
+
+
+color: white;
+display: flex;
+flex-direction: column;
+align-items: center;
+
+
+}
+.pushOne h2{
+
+margin-top: -17px;
+
+
+}
+
